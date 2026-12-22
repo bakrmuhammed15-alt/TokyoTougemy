@@ -1,0 +1,11 @@
+{
+  "name": "tokyo-touge",
+  "version": "1.0.0",
+  "description": "JDM drift game",
+  "author": "me",
+  "main": "main.js",
+  "scripts": { "start": "electron .", "dist": "electron-builder --win portable" },
+  "dependencies": { "three": "0.160.0" },
+  "devDependencies": { "electron": "40.10.3", "electron-builder": "24.13.3" },
+  "build": { "appId": "local.tokyotouge", "productName": "TokyoTouge", "win": { "signAndEditExecutable": false } }
+}
